@@ -41,7 +41,7 @@ A song must follow all rules to be acceptable.
 * Songs that don't comply with the song rules will be skipped.
 * You will not get your spot back if your song is skipped.
 * Individual punishments for not following the rules may be issued.
-* Don't ask for skips in chat. See asking for skips.
+* Don't ask for skips in chat. See [asking for skips](https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#asking-for-skips).
 
 **On stream:**
 
