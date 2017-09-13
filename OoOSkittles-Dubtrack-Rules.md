@@ -73,7 +73,6 @@ Please refrain from doing any of the following:
 * Saying negative things about a song(s), or genre. See [bad-mouthing songs](https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#bad-mouthing-songs).
 * Chatting in a language other than English. (This to understand one another)
 * Spamming. This includes emote and image spam. (Spam does not need to be multiple lines)
-* Using too many CAPS.
 * Asking for others to Downvote a song.
 * Asking for other to give your song props.
 * Discussing politics or religion.
