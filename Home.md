@@ -14,7 +14,7 @@ Rules may be changed at any time. Ignorance doesn't protect from punishment.
 * Bad-mouthing songs: https://git.io/vWJnY#bad-mouthing-songs
 
 ## Song Rules
-The staff will skip songs at their own discretion following these rules.
+The staff will skip songs at their own discretion following these rules. 
 A song must follow all rules to be acceptable.
 
 * Genres: **Almoste everything**
@@ -32,59 +32,51 @@ A song must follow all rules to be acceptable.
   * Aren't longer than 10-15 seconds
 * Songs have to be of a certain **audio quality**. Videos of live performances with bad quality are not allowed.
 
-Song skipping
+## Troll songs
+* Troll songs are **not** allowed.
+* Troll songs will most likely be skipped by any staff member.
+* If staff allows a troll song to play, it will be subject to half the Downvote threshold.
 
-Songs that don't comply with the song rules will be skipped.
-You will not get your spot back if your song is skipped.
-Individual punishments for not following the rules may be issued.
-Don't ask for skips in chat. See asking for skips.
-On stream:
+## Song skipping
+* Songs that don't comply with the song rules will be skipped.
+* You will not get your spot back if your song is skipped.
+* Individual punishments for not following the rules may be issued.
+* Don't ask for skips in chat. See asking for skips.
 
-Only NightBlue3 skips songs. He may do so for any reason. Playing a song against the rules can still result in a punishment after your song plays, even if it is not skipped. (e.g. NSFW, ear rape, etc.) If there are too many skips staff will lock the queue. Only resident DJs and above can play when queue is locked.
+A song gets skipped when:
+* 0 - 50 users: 5 downvotes
+* 50 - 100 users: 10 downvotes
+* 100 - 150 users: 15 downvotes
+* 150+ users: 20 downvotes
 
-Off stream:
+## Community guidelines
+These guidelines apply to the chat and user profiles (username and avatar) within the OoOSkittles Dubtrack room.
+Individual punishments for not following the guidelines may be issued. The staff has explicit discretion to apply their judgment on this as they see fit.
 
-Songs that reach a certain "Meh" threshold will be skipped by the staff.
-These thresholds are based on the number of users:
+> We're here to have fun within the community and listen to music together. We're not here to argue over rules or to find loop holes in them. Where rules do not prevail, common sense shall. Staff members have the power to issue warnings for something even if it's not explicitly included in the rules. Ignoring warnings may result in a mute or ban.
 
-0 - 100 users: 5 Meh
-101 - 250 users: 10 Meh
-251 - 500 users: 15 Meh
-501+ users: 20 Meh
-Producers and Promoters
-
-Producers playing their own music are not allowed. (This includes if the person playing the song had any part of the creation of the song) Promoters that upload music produced by others than themselves are allowed to play music from their channel. However:
-
-Promoted music below a certain quality threshold will be skipped.
-Advertising your channel or account is not allowed. Doing so will result in a warning and in a ban on further violations.
-Community Guidelines
-
-These guidelines apply to the chat and usernames within the Nightblue3 Plug.DJ room.
-Individual punishments for not following the guidelines may be issued. The staff has explicit discretion to apply their judgement on this as they see fit.
-
-We're here to have fun within the community and listen to music together. We're not here to argue over rules or to find loop holes in them. Where rules do not prevail, common sense shall. Staff members have the power to issue warnings for something even if it's not explicitly included in the rules. Ignoring warnings may result in a mute or ban.
-"Do Nots"
+## Do Nots
 
 Please refrain from doing any of the following:
 
-Queuing a song that does not comply with the song rules.
-Asking for skips. See asking for skips.
-Saying negative things about a song(s), or genre. See bad-mouthing songs.
-Chatting in a language other than English. (This is a rule we give little tolerance to)
-Spamming. This includes emote and image spam. (Spam does not need to be multiple lines)
-Using too many CAPS.
-Asking for others to Meh a song.
-Asking for other to give your song props.
-Discussing politics or religion.
-Asking for personal information.
-Impersonating other users or bots.
-Harassing/disrespecting other users.
-Using automated text bots or scripts.
-Baiting or encouraging other users into breaking rules.
-Advertising another Plug.DJ community. (This will result in an immediate ban with no warning)
-Advertising other music sites.
-Using multiple accounts to gain advantages. (playing more songs, giving multiple props)
-SFW Policy
+* Queuing a song that does not comply with the song rules.
+* Asking for skips. See asking for skips.
+* Saying negative things about a song(s), or genre. See bad-mouthing songs.
+* Chatting in a language other than English. (This is a rule we give little tolerance to)
+* Spamming. This includes emote and image spam. (Spam does not need to be multiple lines)
+* Using too many CAPS.
+* Asking for others to Downvote a song.
+* Asking for other to give your song props.
+* Discussing politics or religion.
+* Asking for personal information.
+* Impersonating other users or bots.
+* Harassing/disrespecting other users.
+* Using automated text bots or scripts.
+* Baiting or encouraging other users into breaking rules.
+* Advertising another Dubtrack community. (This will result in an immediate ban with no warning)
+* Advertising other music sites.
+* Using multiple accounts to gain advantages. (playing more songs, giving multiple props)
+## SFW Policy
 
 We want to keep our community SFW (Safe For Work). So songs, their thumbnails, chat messages, and user profiles deemed NSFW (Not Safe For Work) are not allowed!
 
