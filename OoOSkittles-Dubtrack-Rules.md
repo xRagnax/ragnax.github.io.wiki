@@ -4,14 +4,14 @@ Rules may be changed at any time. Ignorance doesn't protect from punishment.
 
 ## Quick Links
 
-* This Page: 
-* Song Rules: 
-* Skipping: 
-* Community Guidelines: 
-* Do Nots: 
-* SFW Policy: 
-* Asking for skips: 
-* Bad-mouthing songs: 
+* This Page: https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules
+* Song Rules: https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#song-rules
+* Skipping: https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#song-skipping
+* Community Guidelines: https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#community-guidelines
+* Do Nots: https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#do-nots
+* SFW Policy: https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#sfw-policy
+* Asking for skips: https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#asking-for-skips
+* Bad-mouthing songs: https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#bad-mouthing-songs
 
 ## Song Rules
 The staff will skip songs at their own discretion following these rules. 
@@ -22,7 +22,7 @@ A song must follow all rules to be acceptable.
 * **Bass-Boosted** songs will be skipped - Please use a normal version of the song.
 * **Acceptable Languages:** English - foreign songs, not in English, may in worse case result in an immediate Soft ban with no warning. (samples and snippets of other languages are fine, if you have a song in question, please ask staff before playing)
 * **Ear rape/jump scare** songs are not allowed and will result in a permanent ban.
-* **NSFW songs** are not allowed. This applies to the video and the lyrics of the song, and includes racism and hate speech. See out SFW Policy for more information.
+* **NSFW songs** are not allowed. This applies to the video and the lyrics of the song, and includes racism and hate speech. See out [SFW Policy](https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#sfw-policy) for more information.
 * **Politics and Religion:** Songs mustn't address politics or religion.
 * **Song history:** Songs mustn't play again within 6 hours. This applies to different remixes aswell.
 * **Song length** mustn't be longer than ***6 minutes and 30 seconds.***
@@ -68,9 +68,9 @@ Individual punishments for not following the guidelines may be issued. The staff
 
 Please refrain from doing any of the following:
 
-* Queuing a song that does not comply with the song rules.
-* Asking for skips. See asking for skips.
-* Saying negative things about a song(s), or genre. See bad-mouthing songs.
+* Queuing a song that does not comply with the [song rules](https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#song-rules).
+* Asking for skips. See [asking for skips](https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#asking-for-skips).
+* Saying negative things about a song(s), or genre. See [bad-mouthing songs](https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#bad-mouthing-songs).
 * Chatting in a language other than English. (This is a rule we give little tolerance to)
 * Spamming. This includes emote and image spam. (Spam does not need to be multiple lines)
 * Using too many CAPS.
@@ -94,7 +94,7 @@ Banned NSFW channels: WaifuWednesday, HentaiDude
 Breaking the SFW policy will likely result in a permanent ban from the community.
 ## Asking for skips
 
-We use "Downvote" to skip songs off stream (see song skipping).
+We use "Downvote" to skip songs off stream (see [song skipping](https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#song-skipping)).
 
 > So please don't ask for skips or a Downvote in chat since it doesn't add any value to chat. Doing so will result in a warning, mute, or ban.
 ## Bad-mouthing songs
