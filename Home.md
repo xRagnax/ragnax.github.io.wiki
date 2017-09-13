@@ -18,35 +18,21 @@ Rules may be changed at any time. Ignorance doesn't protect from punishment.
 The staff will skip songs at their own discretion following these rules.
 A song must follow all rules to be acceptable.
 
-* Genres: Allmoste everything
-* * Country, NightCore, Troll & Meme Music are **NOT** allowed.
-* Nightcore is allowed.
-* Chill is allowed if it has EDM elements and is not overly chill.
-Stephen - Crossfire is fine
-The Chainsmokers - Don't Let Me Down (Illenium Remix) is fine
-EDEN - Billie Jean is not
-Subtract - Falling is not
-Bass-Boosted songs will be skipped - Please use a normal version of the song.
-Acceptable Languages: English or Japanese - foreign songs, not in English or Japanese, may result in an immediate ban with no warning. (samples and snippets of other languages are fine, if you have a song in question, please ask staff before playing)
-AMVs (Anime Music Videos) are allowed.
-Troll songs are allowed on stream. See troll songs for further rules.
-Ear rape/jump scare songs are not allowed and will result in a permanent ban.
-NSFW songs are not allowed. This applies to the video and the lyrics of the song, and includes racism and hate speech. See out SFW Policy for more information.
-Politics and Religion: Songs mustn't address politics or religion.
-Song history: Songs mustn't play again within 6 hours. This applies to different remixes aswell.
-Song length mustn't be longer than 6 minutes and 30 seconds.
-Intros and outros within videos are fine if they:
-Have music that complies with the other rules
-Don't include advertising talk
-Aren't longer than 10-15 seconds
-Songs have to be of a certain audio quality. Videos of live performances with bad quality are not allowed.
-Producers & Promoters: See Producers and Promoters.
-Troll songs
+* Genres: **Almoste everything**
+  * **Country, NightCore, AMV, Troll & Meme Music** are **NOT** allowed.
+* **Bass-Boosted** songs will be skipped - Please use a normal version of the song.
+* **Acceptable Languages:** English - foreign songs, not in English, may in worse case result in an immediate Soft ban with no warning. (samples and snippets of other languages are fine, if you have a song in question, please ask staff before playing)
+* **Ear rape/jump scare** songs are not allowed and will result in a permanent ban.
+* **NSFW songs** are not allowed. This applies to the video and the lyrics of the song, and includes racism and hate speech. See out SFW Policy for more information.
+* **Politics and Religion:** Songs mustn't address politics or religion.
+* **Song history:** Songs mustn't play again within 6 hours. This applies to different remixes aswell.
+* **Song length** mustn't be longer than ***6 minutes and 30 seconds.***
+* **Intros and outros** within videos are fine if they:
+  * Have music that complies with the other rules
+  * Don't include advertising talk
+  * Aren't longer than 10-15 seconds
+* Songs have to be of a certain **audio quality**. Videos of live performances with bad quality are not allowed.
 
-Troll songs are only allowed on stream.
-Troll songs don't have to be on genre. However, they have to follow the other rules.
-Troll songs will most likely be skipped by Nightblue3.
-If staff allows a troll song to play, it will be subject to half the Meh threshold.
 Song skipping
 
 Songs that don't comply with the song rules will be skipped.
