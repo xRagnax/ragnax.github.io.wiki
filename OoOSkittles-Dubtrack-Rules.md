@@ -25,7 +25,7 @@ A song must follow all rules to be acceptable.
 * **NSFW songs** are not allowed. This applies to the video and the lyrics of the song, and includes racism and hate speech. See out [SFW Policy](https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#sfw-policy) for more information.
 * **Politics and Religion:** Songs mustn't address politics or religion.
 * **Song history:** Songs mustn't play again within 6 hours. This applies to different remixes aswell.
-* **Song length** mustn't be longer than ***6 minutes and 30 seconds.***
+* **Song length** mustn't be longer than ***7 Minutes.***
 * **Intros and outros** within videos are fine if they:
   * Have music that complies with the other rules
   * Don't include advertising talk
