@@ -14,9 +14,8 @@ Rules may be changed at any time. Ignorance doesn't protect from punishment.
 * Bad-mouthing songs: https://git.io/vWJnY#bad-mouthing-songs
 
 ## Song Rules
-
-`The staff will skip songs at their own discretion following these rules.
-A song must follow all rules to be acceptable.`
+The staff will skip songs at their own discretion following these rules.
+A song must follow all rules to be acceptable.
 
 * Genres: **Almoste everything**
   * **Country, NightCore, AMV, Troll & Meme Music** are **NOT** allowed.
