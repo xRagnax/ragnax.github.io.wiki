@@ -43,6 +43,15 @@ A song must follow all rules to be acceptable.
 * Individual punishments for not following the rules may be issued.
 * Don't ask for skips in chat. See asking for skips.
 
+**On stream:**
+
+Only OoOSkittles skips songs. she may do so for any reason. Playing a song against the rules can still result in a punishment after your song plays, even if it is not skipped. (e.g. NSFW, ear rape, etc.).
+
+**Off stream:**
+
+Songs that reach a certain "Downvote" threshold will be skipped by the staff.
+These thresholds are based on the number of users:
+
 A song gets skipped when:
 * 0 - 50 users: 5 downvotes
 * 50 - 100 users: 10 downvotes
@@ -78,23 +87,21 @@ Please refrain from doing any of the following:
 * Using multiple accounts to gain advantages. (playing more songs, giving multiple props)
 ## SFW Policy
 
-We want to keep our community SFW (Safe For Work). So songs, their thumbnails, chat messages, and user profiles deemed NSFW (Not Safe For Work) are not allowed!
+We want to keep our community **SFW** (Safe For Work). So songs, their thumbnails, chat messages, and user profiles deemed **NSFW** (Not Safe For Work) are not allowed!
 
-NSFW: Content that includes anyone or anything actively involved in a sexual manner in a video. For example, men/women indecently exposed with garments less than normal outside bikinis or swimming accessories, sexual harassment, hate speech (racial slurs, sexual slurs) or overtly violent and offensive videos showcasing someone or thing getting hurt or killed.
+> NSFW: Content that includes anyone or anything actively involved in a sexual manner in a video. For example, men/women indecently exposed with garments less than normal outside bikinis or swimming accessories, sexual harassment, hate speech (racial slurs, sexual slurs) or overtly violent and offensive videos showcasing someone or thing getting hurt or killed.
 Banned NSFW channels: WaifuWednesday, HentaiDude
 Breaking the SFW policy will likely result in a permanent ban from the community.
-Asking for skips
+## Asking for skips
 
-We use "Meh's" to skip songs off stream (see song skipping).
+We use "Downvote" to skip songs off stream (see song skipping).
 
-So please don't ask for skips or a Meh in chat since it doesn't add any value to chat. Doing so will result in a warning, mute, or ban.
-Bad-mouthing songs
+> So please don't ask for skips or a Downvote in chat since it doesn't add any value to chat. Doing so will result in a warning, mute, or ban.
+## Bad-mouthing songs
 
-Please understand that we respect your opinion, but voicing a negative opinion about a song does not add anything of value to the chat. Please just Meh and mute the song if you do not like it. Doing otherwise will be considered spam in the chat and be treated as having asked for a skip.
-Arguing with staff
+> Please understand that we respect your opinion, but voicing a negative opinion about a song does not add anything of value to the chat. Please just Downvote and mute the song if you do not like it. Doing otherwise will be considered spam in the chat and be treated as having asked for a skip.
+## Arguing with staff
 
-We understand that you may not agree with the what or how the staff are doing their job. While having a discussion is one thing, Arguing with the staff in chat or trash talking them will do no good. Please PM the staff member you have a disagreement with, and try to resolve the problem. If you have an issue with a staff member, please DM Dee_Spyder(Dee_Spyder#2375) or Laquett(Laquett#1006) on discord. If you disrespect the staff, ignore warnings or request from staff, or are trying to disrupt the actions of the staff you will face punishment, regardless of your rank.
-Miscellaneous
+> We understand that you may not agree with the what or how the staff are doing their job. While having a discussion is one thing, Arguing with the staff in chat or trash talking them will do no good. Please PM the staff member you have a disagreement with, and try to resolve the problem. If you have an issue with a staff member, please DM Ragnax (Ragnax#4632) or Leaf(leaf#1058) on discord. If you disrespect the staff, ignore warnings or request from staff, or are trying to disrupt the actions of the staff you will face punishment, regardless of your rank.
 
-Linking other music sites or Plug.DJ rooms will result in a permanent ban.
-Trying to evade a ban will result in all accounts being permanently banned.
+
