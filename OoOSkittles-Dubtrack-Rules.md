@@ -4,14 +4,14 @@ Rules may be changed at any time. Ignorance doesn't protect from punishment.
 
 ## Quick Links
 
-* **This Page:** https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules
-* **Song Rules:** https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#song-rules
-* **Skipping:** https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#song-skipping
-* **Community Guidelines:** https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#community-guidelines
-* **Do Nots:** https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#do-nots
-* **SFW Policy:** https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#sfw-policy
-* **Asking for skips:** https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#asking-for-skips
-* **Bad-mouthing songs:** https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#bad-mouthing-songs
+* **This Page:** https://git.io/v5SXU
+* **Song Rules:** https://git.io/v5SXU#song-rules
+* **Skipping:** https://git.io/v5SXU#song-skipping
+* **Community Guidelines:** https://git.io/v5SXU#community-guidelines
+* **Do Nots:** https://git.io/v5SXU#do-nots
+* **SFW Policy:** https://git.io/v5SXU#sfw-policy
+* **Asking for skips:** https://git.io/v5SXU#asking-for-skips
+* **Bad-mouthing songs:** https://git.io/v5SXU#bad-mouthing-songs
 
 ## Song Rules
 The staff will skip songs at their own discretion following these rules. 
