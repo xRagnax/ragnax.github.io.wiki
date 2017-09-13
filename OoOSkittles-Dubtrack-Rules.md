@@ -20,7 +20,7 @@ A song must follow all rules to be acceptable.
 * Genres: **Almoste everything**
   * **Country, NightCore, AMV, Troll & Meme Music** are **NOT** allowed.
 * **Bass-Boosted** songs will be skipped - Please use a normal version of the song.
-* **Acceptable Languages:** English - foreign songs, not in English, may in worse case result in an immediate Soft ban with no warning. (samples and snippets of other languages are fine, if you have a song in question, please ask staff before playing)
+* **Acceptable Languages:** Anything, keep in mind if the song doesn't follow the rules it will still get skipped!
 * **Ear rape/jump scare** songs are not allowed and will result in a permanent ban.
 * **NSFW songs** are not allowed. This applies to the video and the lyrics of the song, and includes racism and hate speech. See out [SFW Policy](https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#sfw-policy) for more information.
 * **Politics and Religion:** Songs mustn't address politics or religion.
@@ -45,7 +45,7 @@ A song must follow all rules to be acceptable.
 
 **On stream:**
 
-Only OoOSkittles skips songs. she may do so for any reason. Playing a song against the rules can still result in a punishment after your song plays, even if it is not skipped. (e.g. NSFW, ear rape, etc.).
+Only OoOSkittles skips songs. She may do so for any reason. Playing a song against the rules can still result in a punishment after your song plays, even if it is not skipped. (e.g. NSFW, ear rape, etc.).
 
 **Off stream:**
 
@@ -71,7 +71,7 @@ Please refrain from doing any of the following:
 * Queuing a song that does not comply with the [song rules](https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#song-rules).
 * Asking for skips. See [asking for skips](https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#asking-for-skips).
 * Saying negative things about a song(s), or genre. See [bad-mouthing songs](https://github.com/xRagnax/ragnax.github.io/wiki/OoOSkittles-Dubtrack-Rules#bad-mouthing-songs).
-* Chatting in a language other than English. (This is a rule we give little tolerance to)
+* Chatting in a language other than English. (This to understand one another)
 * Spamming. This includes emote and image spam. (Spam does not need to be multiple lines)
 * Using too many CAPS.
 * Asking for others to Downvote a song.
