@@ -17,7 +17,7 @@ Rules may be changed at any time. Ignorance doesn't protect from punishment.
 The staff will skip songs at their own discretion following these rules. 
 A song must follow all rules to be acceptable.
 
-* Genres: **Almoste everything**
+* Genres: **Almost everything**
   * **Country, NightCore, AMV, Troll & Meme Music** are **NOT** allowed.
 * **Bass-Boosted** songs will be skipped - Please use a normal version of the song.
 * **Acceptable Languages:** Anything, keep in mind if the song doesn't follow the rules it will still get skipped!
