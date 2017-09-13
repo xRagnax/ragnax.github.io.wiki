@@ -1,5 +1,5 @@
 # OoOSkittles Dubtrack Room Rules
-These are the rules and guidelines for the Dubtrack room.
+These are the rules and guidelines for the [OoOSkittles Dubtrack room.](https://www.dubtrack.fm/join/skittlesplz)
 Rules may be changed at any time. Ignorance doesn't protect from punishment.
 
 ## Quick Links
@@ -7,11 +7,11 @@ Rules may be changed at any time. Ignorance doesn't protect from punishment.
 * This Page: 
 * Song Rules: 
 * Skipping: 
-* Community Guidelines: https://git.io/vWJnY#community-guidelines
-* Do Nots: https://git.io/vWJnY#do-nots
-* SFW Policy: https://git.io/vWJnY#sfw-policy
-* Asking for skips: https://git.io/vWJnY#asking-for-skips
-* Bad-mouthing songs: https://git.io/vWJnY#bad-mouthing-songs
+* Community Guidelines: 
+* Do Nots: 
+* SFW Policy: 
+* Asking for skips: 
+* Bad-mouthing songs: 
 
 ## Song Rules
 The staff will skip songs at their own discretion following these rules. 
