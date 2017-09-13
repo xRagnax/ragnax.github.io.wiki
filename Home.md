@@ -19,7 +19,7 @@ The staff will skip songs at their own discretion following these rules.
 A song must follow all rules to be acceptable.
 
 * Genres: Allmoste everything
-* Country, NightCore, Troll & Meme Music are NOT allowed.
+* * Country, NightCore, Troll & Meme Music are **NOT** allowed.
 * Nightcore is allowed.
 * Chill is allowed if it has EDM elements and is not overly chill.
 Stephen - Crossfire is fine
